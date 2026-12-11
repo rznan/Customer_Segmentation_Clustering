@@ -13,3 +13,10 @@ and Clustering on a customer dataset to:
 - seaborn       <- data visualization
 - matplotlib    <- data visualization
 - scikit-learn  <- Clustering with KMeans
+
+## Results:
+View the notebook: `./nb.ipynb`; the exported csv and scatterplot on `out/`.
+
+The summary: Cluster 4 is the ideal due to high income and high spending score.
+This cluster is made of 53.8% female and 46.2% male customers, with a avg age 
+of 32 years.
